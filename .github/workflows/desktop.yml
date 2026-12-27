@@ -103,6 +103,7 @@ jobs:
       # artifacts only.
       - name: Upload to the website
         if: env.HAS_DEPLOY == 'true'
+        continue-on-error: true
         shell: bash
         env:
           DEPLOY_KEY: ${{ secrets.VPS_DEPLOY_KEY }}
