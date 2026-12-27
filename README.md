@@ -119,7 +119,7 @@ there.
 
 Fork the repo and open the **Actions** tab. `.github/workflows/desktop.yml` builds Windows and
 Linux installers on every push to `main` and keeps them as artifacts on the run. It needs no
-secrets; the insider and upload steps skip themselves.
+secrets. Pushing a version tag like `v0.2.9` also puts the installers in a draft release.
 
 </details>
 
@@ -200,7 +200,6 @@ set in the app.
 | Shared scoring rules (`packages/core/`) | **In progress.** TypeScript re-implementation of the reference rules, with tests. Not used by any page yet. |
 | Collector (`reference/signal/`) | **Reference code only.** The earlier single-user collector (SQLite, keyword scoring, Telegram). It is not built or run from this repo. |
 | Hosted app with accounts | **Not built.** |
-| Insider builds | The code path exists (an invite code instead of a key). It needs a gateway address this repo does not contain, so a build from source never uses it. |
 
 ## Measured numbers
 

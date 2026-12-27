@@ -754,9 +754,7 @@
     var AI = global.SignalAI;
     var s = AI.getSettings();
     if (!AI.canCall(s) || !s.model) {
-      return global.SignalInsider
-        ? { ok: false, note: "Enter your invite to ask Signal.", link: ["setup.html", "Enter invite"] }
-        : { ok: false, note: "Add a model key in Settings → AI scoring to ask the agent. Repeating searches work without one." };
+      return { ok: false, note: "Add a model key in Settings → AI scoring to ask the agent. Repeating searches work without one." };
     }
     return { ok: true, note: "" };
   }
