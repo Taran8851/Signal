@@ -9,7 +9,7 @@ care about, and tells you about the few worth your time.
 
 [![Desktop builds](https://github.com/Taran8851/Signal/actions/workflows/desktop.yml/badge.svg)](https://github.com/Taran8851/Signal/actions/workflows/desktop.yml)
 
-Linux · Windows · MIT licence · your own model key · no account
+Linux · Windows · MITNC-1.1 · your own model key · no account
 
 [Screenshots](#screenshots) · [Build it](#build-it) · [How it decides](#how-it-decides) ·
 [What works today](#what-works-today-and-what-does-not) · [Measured numbers](#measured-numbers)
@@ -245,7 +245,7 @@ The website is not in this repo.
 
 ## Credits and licences
 
-Signal is released under the [MIT licence](LICENSE).
+Signal is released under the [MIT + No Capture License (MITNC-1.1)](LICENSE).
 
 - **[Tauri](https://tauri.app)** (MIT / Apache-2.0) is the app shell.
 - **[Obscura](https://github.com/h4ckf0r0day/obscura)** (Apache-2.0) is linked in to read pages
